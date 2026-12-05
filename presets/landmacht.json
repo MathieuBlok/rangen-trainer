@@ -176,15 +176,352 @@
       "id": "landmacht-baret",
       "name": "Baretemblemen Landmacht",
       "subcategories": [
-        "Genie"
+        "Artillerie",
+        "Cavalerie",
+        "Geestelijke verzorging",
+        "Genie",
+        "Infanterie",
+        "Informatiemanoeuvre",
+        "Opleidingen",
+        "Overig",
+        "Staf",
+        "Verbindingsdienst"
       ],
       "items": [
         {
-          "id": "bt-genie",
-          "name": "Genie",
+          "id": "bt-artillerie-luchtdoelartillerie",
+          "name": "Luchtdoelartillerie",
+          "salutation": "",
+          "subcat": "Artillerie",
+          "image": "img/jpg/Artillerie_Luchtdoelartillerie.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-artillerie-rijdende-artillerie",
+          "name": "Rijdende artillerie",
+          "salutation": "",
+          "subcat": "Artillerie",
+          "image": "img/jpg/Artillerie_Rijdende_artillerie.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-artillerie-veldartillerie",
+          "name": "Veldartillerie",
+          "salutation": "",
+          "subcat": "Artillerie",
+          "image": "img/jpg/Artillerie_Veldartillerie.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-cavalerie-algemeen",
+          "name": "Cavalerie (algemeen)",
+          "salutation": "",
+          "subcat": "Cavalerie",
+          "image": "img/jpg/Cavalerie_Algemeen.png",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-cavalerie-huzaren-prinses-catharina-amalia",
+          "name": "Huzaren Prinses Catharina-Amalia",
+          "salutation": "",
+          "subcat": "Cavalerie",
+          "image": "img/jpg/Cavalerie_Huzaren_Prinses_Catharina-Amalia.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-cavalerie-huzaren-van-boreel",
+          "name": "Huzaren van Boreel",
+          "salutation": "",
+          "subcat": "Cavalerie",
+          "image": "img/jpg/Cavalerie_Huzaren_van_Boreel.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-aalmoezenier",
+          "name": "Aalmoezenier",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Aalmoezenier.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-boeddhistische-geestelijke-verzorging",
+          "name": "Boeddhistische geestelijke verzorging",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Boeddhistische_geestelijke_verzorging.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-humanistisch-raadsman",
+          "name": "Humanistisch Raadsman",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Humanistisch_Raadsman.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-imam",
+          "name": "Imam",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Imam.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-legerpredikant",
+          "name": "Legerpredikant",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Legerpredikant.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-pandit",
+          "name": "Pandit",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Pandit.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-geestelijke-verzorging-rabbijn",
+          "name": "Rabbijn",
+          "salutation": "",
+          "subcat": "Geestelijke verzorging",
+          "image": "img/jpg/Geestelijke_verzorging_Rabbijn.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-genie-algemeen",
+          "name": "Genie (algemeen)",
           "salutation": "",
           "subcat": "Genie",
-          "image": "img/jpg/Baretembleem-Genie.jpg",
+          "image": "img/jpg/Genie_Algemeen.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-genie-fortificaties",
+          "name": "Fortificaties",
+          "salutation": "",
+          "subcat": "Genie",
+          "image": "img/jpg/Genie_Fortificaties.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-genie-pioniers",
+          "name": "Pioniers",
+          "salutation": "",
+          "subcat": "Genie",
+          "image": "img/jpg/Genie_Pioniers.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-genie-pontoniers",
+          "name": "Pontoniers",
+          "salutation": "",
+          "subcat": "Genie",
+          "image": "img/jpg/Genie_Pontoniers.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-algemeen",
+          "name": "Infanterie (algemeen)",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Algemeen.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-garde-fuseliers-prinses-irene",
+          "name": "Garde Fuseliers Prinses Irene",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Garde_Fuseliers_Prinses_Irene.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-garde-grenadiers",
+          "name": "Garde Grenadiers",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Garde_Grenadiers.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-garde-jagers",
+          "name": "Garde Jagers",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Garde_Jagers.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-korps-commandotroepen",
+          "name": "Korps Commandotroepen",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Korps_Commandotroepen.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-korps-nationale-reserve",
+          "name": "Korps Nationale Reserve",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Korps_Nationale_Reserve.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-limburgse-jagers",
+          "name": "Limburgse Jagers",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Limburgse_Jagers.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-oranje-gelderland",
+          "name": "Oranje Gelderland",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Oranje_Gelderland.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-prins-johan-willem-friso",
+          "name": "Prins Johan Willem Friso",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Prins_Johan_Willem_Friso.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-stoottroepen-prins-bernhard",
+          "name": "Stoottroepen 'Prins Bernhard'",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Stoottroepen_'Prins Bernhard'.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-infanterie-van-heutsz",
+          "name": "Van Heutsz",
+          "salutation": "",
+          "subcat": "Infanterie",
+          "image": "img/jpg/Infanterie_Van_Heutsz.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-informatiemanoeuvre-korps-communicatie-en-engagement-prinses-ariane",
+          "name": "Communicatie en Engagement Prinses Ariane",
+          "salutation": "",
+          "subcat": "Informatiemanoeuvre",
+          "image": "img/jpg/Informatiemanoeuvre_Korps_Communicatie_en_Engagement_Prinses_Ariane.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-informatiemanoeuvre-korps-inlichtingen-en-veiligheid-prinses-alexia",
+          "name": "Inlichtingen en Veiligheid Prinses Alexia",
+          "salutation": "",
+          "subcat": "Informatiemanoeuvre",
+          "image": "img/jpg/Informatiemanoeuvre_Korps_Inlichtingen_en_Veiligheid_Prinses_Alexia.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-opleidingen-kma",
+          "name": "KMA",
+          "salutation": "",
+          "subcat": "Opleidingen",
+          "image": "img/jpg/Opleidingen_KMA.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-opleidingen-kms",
+          "name": "KMS",
+          "salutation": "",
+          "subcat": "Opleidingen",
+          "image": "img/jpg/Opleidingen_KMS.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-opleidingen-lichamelijke-opvoeding-sportorganisatie",
+          "name": "Lichamelijke Opvoeding Sportorganisatie",
+          "salutation": "",
+          "subcat": "Opleidingen",
+          "image": "img/jpg/Opleidingen_Lichamelijke_Opvoeding_Sportorganisatie.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-bevoorrading-en-transport",
+          "name": "Bevoorrading en Transport",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_Bevoorrading_en_Transport.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-geneeskundige-dienst",
+          "name": "Geneeskundige Dienst",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_Geneeskundige_Dienst.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-militair-psychologische-en-sociologische-dienst",
+          "name": "Militair Psychologische en Sociologische Dienst",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_Militair_Psychologische_en_Sociologische_Dienst.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-militaire-administratie",
+          "name": "Militaire Administratie",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_Militaire_Administratie.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-militaire-juridische-dienst",
+          "name": "Militaire Juridische Dienst",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_Militaire_Juridische_Dienst.png",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-studenten-weerbaarheid",
+          "name": "Studenten weerbaarheid",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_studenten_weerbaarheid.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-overig-technische-dienst",
+          "name": "Technische Dienst",
+          "salutation": "",
+          "subcat": "Overig",
+          "image": "img/jpg/Overig_Technische_Dienst.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-staf-technischestaf",
+          "name": "Technische Staf",
+          "salutation": "",
+          "subcat": "Staf",
+          "image": "img/jpg/Staf_TechnischeStaf.jpg",
+          "customSrc": ""
+        },
+        {
+          "id": "bt-verbindingsdienst-algemeen",
+          "name": "Verbindingsdienst (algemeen)",
+          "salutation": "",
+          "subcat": "Verbindingsdienst",
+          "image": "img/jpg/Verbindingsdienst_Algemeen.jpg",
           "customSrc": ""
         }
       ]
