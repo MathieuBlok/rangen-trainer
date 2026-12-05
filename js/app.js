@@ -625,3 +625,41 @@ document.getElementById("edit-unit-name-input").addEventListener("input", (e) =>
 });
 
 renderSetup();
+
+// Presets: files in presets/ listed in presets/index.json. Adding a preset merges its units into your data.
+async function initPresets() {
+  const sel = document.getElementById("preset-select");
+  const btn = document.getElementById("load-preset-btn");
+  try {
+    const res = await fetch("presets/index.json");
+    if (!res.ok) throw new Error(res.status);
+    const list = await res.json();
+    sel.innerHTML = '<option value="">Kies een preset...</option>' +
+      list.map((p) => `<option value="${esc(p.file)}">${esc(p.name || p.file)}</option>`).join("");
+  } catch {
+    sel.innerHTML = '<option value="">Presets niet beschikbaar</option>';
+    sel.disabled = btn.disabled = true;
+    return;
+  }
+  btn.addEventListener("click", async () => {
+    if (!sel.value) return;
+    try {
+      const res = await fetch(`presets/${sel.value}`);
+      if (!res.ok) throw new Error(res.status);
+      const preset = await res.json();
+      if (!isValidState(preset)) throw new Error("format");
+      const incoming = migrateState(preset).units;
+      const clash = Object.keys(incoming).filter((id) => storeState.units[id]);
+      if (clash.length && !confirm(`Deze onderdelen bestaan al en worden vervangen: ${clash.map((id) => storeState.units[id].name).join(", ")}. Doorgaan?`)) return;
+      Object.assign(storeState.units, incoming);
+      saveStore(storeState);
+      activeManageUnitId = Object.keys(incoming)[0];
+      renderManage();
+      renderSetup();
+      alert(`${Object.keys(incoming).length} onderdeel/onderdelen toegevoegd.`);
+    } catch {
+      alert("Preset laden mislukt.");
+    }
+  });
+}
+initPresets();
