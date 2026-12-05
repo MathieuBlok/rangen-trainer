@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rangen Trainer - Koninklijke Landmacht</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="dark-theme">
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-dot"></span>
+            <div>
+                <h1>Rangen Trainer</h1>
+                <p class="subtitle">Lokaal oefenplatform - Koninklijke Landmacht</p>
+            </div>
+        </div>
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="setup">Instellingen</button>
+            <button class="tab-btn" data-tab="practice">Oefenen</button>
+            <button class="tab-btn" data-tab="manage">Onderdelen &amp; SVG's</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- INSTELLINGEN -->
+        <section id="tab-setup" class="panel active">
+            <div class="grid-2">
+                <div class="card">
+                    <h2>1. Onderdelen (krijgsmachtdelen / groepen)</h2>
+                    <p class="muted">Selecteer een of meerdere onderdelen om te oefenen.</p>
+                    <div id="units-list" class="checkbox-group"></div>
+                </div>
+
+                <div class="card">
+                    <h2>2. Sub-onderdelen (toggles)</h2>
+                    <p class="muted">Minstens een toggle moet aan staan om te starten.</p>
+                    <div id="shared-subcats" class="toggle-list"></div>
+                    <div id="extra-subcats-wrap" class="extra-wrap hidden">
+                        <h3>Afwijkende sub-onderdelen geselecteerde onderdelen</h3>
+                        <div id="extra-subcats" class="toggle-list"></div>
+                    </div>
+                    <p id="setup-warning" class="error-text hidden">Zet minimaal een sub-onderdeel aan om te starten.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid-2 mt-16">
+                <div class="card">
+                    <h2>3. Oefenvorm &amp; richting</h2>
+                    <label class="field-label">Antwoordvorm</label>
+                    <div class="segmented" id="mode-select">
+                        <button type="button" class="seg-btn active" data-mode="mcq">Meerkeuze (4 opties)</button>
+                        <button type="button" class="seg-btn" data-mode="reveal">Klik om rang te tonen</button>
+                    </div>
+
+                    <label class="field-label mt-12">Oefenrichting</label>
+                    <div class="segmented" id="direction-select">
+                        <button type="button" class="seg-btn active" data-dir="img-to-name">Teken -> Benaming</button>
+                        <button type="button" class="seg-btn" data-dir="name-to-img">Benaming -> Teken</button>
+                    </div>
+                </div>
+
+                <div class="card flex-between-col">
+                    <div>
+                        <h2>4. Sessieregels</h2>
+                        <ul class="rules-list">
+                            <li>Alle geselecteerde rangen komen in willekeurige volgorde voorbij.</li>
+                            <li>Fout beantwoorde rangen worden willekeurig opnieuw in de stapel gezet tot je ze goed
+                                hebt.</li>
+                            <li>Bij meerkeuze komen de 3 alternatieven uit actieve toggles (bij voorkeur uit hetzelfde
+                                sub-onderdeel).</li>
+                        </ul>
+                    </div>
+                    <button id="start-btn" class="btn-primary mt-16">Start oefening</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- OEFENING -->
+        <section id="tab-practice" class="panel">
+            <div class="practice-header card">
+                <div>
+                    <span class="badge" id="practice-meta">Landmacht - Manschappen</span>
+                    <div class="progress-text mt-4" id="progress-text">Kaart 1 - Resterend in stapel: 0</div>
+                </div>
+                <div class="stats-inline">
+                    <span>Goed: <strong id="stat-correct">0</strong></span>
+                    <span>Fout (herhaald): <strong id="stat-wrong">0</strong></span>
+                    <button id="quit-btn" class="btn-secondary btn-sm">Stop / Menu</button>
+                </div>
+            </div>
+
+            <div id="flashcard-stage" class="card card-center mt-16">
+                <div id="prompt-area" class="prompt-area"></div>
+
+                <div id="mcq-area" class="mcq-grid mt-16 hidden"></div>
+
+                <div id="reveal-area" class="reveal-area mt-16 hidden">
+                    <button id="show-answer-btn" class="btn-secondary">Toon benaming / teken</button>
+                    <div id="revealed-answer" class="revealed-box hidden"></div>
+                    <div id="self-grade-buttons" class="grade-row mt-12 hidden">
+                        <button id="grade-wrong-btn" class="btn-danger">Fout (opnieuw in stapel)</button>
+                        <button id="grade-right-btn" class="btn-success">Goed</button>
+                    </div>
+                </div>
+
+                <div id="feedback-bar" class="feedback-bar mt-16 hidden"></div>
+                <button id="next-card-btn" class="btn-primary mt-12 hidden">Volgende kaart</button>
+            </div>
+
+            <div id="summary-card" class="card mt-16 hidden">
+                <h2>Ronde voltooid!</h2>
+                <p id="summary-text" class="mt-8"></p>
+                <div class="row-gap mt-16">
+                    <button id="restart-btn" class="btn-primary">Nogmaals oefenen</button>
+                    <button id="back-to-setup-btn" class="btn-secondary">Naar instellingen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BEHEER -->
+        <section id="tab-manage" class="panel">
+            <div class="card">
+                <div class="row-between">
+                    <div>
+                        <h2>Onderdelen, sub-onderdelen &amp; rangen beheren</h2>
+                        <p class="muted">Pas sub-onderdelen modulair aan, wijzig rangbenamingen of koppel SVG-bestanden.
+                        </p>
+                    </div>
+                    <div class="row-gap">
+                        <button id="export-json-btn" class="btn-secondary btn-sm">Exporteer JSON</button>
+                        <label class="btn-secondary btn-sm file-label">
+                            Importeer JSON
+                            <input type="file" id="import-json-input" accept=".json" hidden />
+                        </label>
+                        <button id="reset-default-btn" class="btn-danger btn-sm">Standaard herstellen</button>
+                    </div>
+                </div>
+
+                <div class="grid-2 mt-16">
+                    <div>
+                        <label class="field-label">Kies of maak een onderdeel</label>
+                        <div class="row-gap">
+                            <select id="manage-unit-select" class="input"></select>
+                            <button id="delete-unit-btn" class="btn-danger btn-sm" type="button">Verwijder
+                                onderdeel</button>
+                        </div>
+                        <div class="row-gap mt-8">
+                            <input id="edit-unit-name-input" class="input" type="text"
+                                placeholder="Naam van dit onderdeel" />
+                        </div>
+                        <div class="row-gap mt-8">
+                            <input id="new-unit-input" class="input" type="text"
+                                placeholder="Nieuw onderdeel (bijv. Luchtmacht)" />
+                            <button id="add-unit-btn" class="btn-primary btn-sm" type="button">+ Onderdeel</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="field-label">Sub-onderdelen van dit onderdeel (toevoegen / verwijderen)</label>
+                    <div class="row-gap">
+                        <input id="new-subcat-input" class="input" type="text"
+                            placeholder="Nieuw sub-onderdeel (bijv. Hoofdofficieren)" />
+                        <button id="add-subcat-btn" class="btn-secondary btn-sm">+ Sub-onderdeel</button>
+                    </div>
+                    <div id="manage-subcats-chips" class="chips-row mt-8"></div>
+                </div>
+            </div>
+
+            <div class="card mt-16">
+                <div class="row-between">
+                    <h3>Items binnen geselecteerd onderdeel</h3>
+                    <button id="add-rank-btn" class="btn-primary btn-sm">+ Nieuw item toevoegen</button>
+                </div>
+                <div id="ranks-editor-list" class="ranks-list mt-12"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="data/defaults.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

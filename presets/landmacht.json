@@ -1,0 +1,193 @@
+{
+  "version": 2,
+  "units": {
+    "landmacht": {
+      "id": "landmacht",
+      "name": "Koninklijke Landmacht",
+      "subcategories": [
+        "Manschappen",
+        "Onderofficieren",
+        "Officieren"
+      ],
+      "items": [
+        {
+          "id": "lm-1",
+          "name": "soldaat der 3e klasse",
+          "salutation": "soldaat*",
+          "subcat": "Manschappen",
+          "image": "img/svg/Nl-landmacht-soldaat-der-3e-klasse.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-2",
+          "name": "soldaat der 2e klasse",
+          "salutation": "soldaat*",
+          "subcat": "Manschappen",
+          "image": "img/svg/Nl-landmacht-soldaat_der_2e_klasse.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-3",
+          "name": "soldaat der 1e klasse",
+          "salutation": "soldaat*",
+          "subcat": "Manschappen",
+          "image": "img/svg/Nl-landmacht-soldaat_der_1e_klasse.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-4",
+          "name": "korporaal",
+          "salutation": "korporaal",
+          "subcat": "Manschappen",
+          "image": "img/svg/Nl-landmacht-korporaal.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-5",
+          "name": "korporaal der 1e klasse",
+          "salutation": "korporaal",
+          "subcat": "Manschappen",
+          "image": "img/svg/Nl-landmacht-korporaal_der_1e_klasse.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-6",
+          "name": "sergeant/wachtmeester",
+          "salutation": "sergeant/wachtmeester",
+          "subcat": "Onderofficieren",
+          "image": "img/svg/Nl-landmacht-sergeant-wachtmeester.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-7",
+          "name": "sergeant der 1e klasse/wachtmeester der 1e klasse",
+          "salutation": "sergeant/wachtmeester",
+          "subcat": "Onderofficieren",
+          "image": "img/svg/Nl-landmacht-sergeant_der_1e_klasse-wachtmeester-der-1e-klasse.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-8",
+          "name": "sergeant-majoor/opperwachtmeester",
+          "salutation": "sergeant-majoor/opperwachtmeester",
+          "subcat": "Onderofficieren",
+          "image": "img/svg/Nl-landmacht-sergeant_majoor-opperwachtmeester.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-9",
+          "name": "adjudant-onderofficier",
+          "salutation": "adjudant",
+          "subcat": "Onderofficieren",
+          "image": "img/svg/Nl-landmacht-adjudant_onderofficier.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-10",
+          "name": "vaandrig/kornet",
+          "salutation": "vaandrig/kornet",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-vaandrig.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-11",
+          "name": "tweede luitenant",
+          "salutation": "luitenant",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-tweede_luitenant.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-12",
+          "name": "eerste luitenant",
+          "salutation": "luitenant",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-eerste_luitenant.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-13",
+          "name": "kapitein/ritmeester",
+          "salutation": "kapitein/ritmeester",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-kapitein_ritmeester.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-14",
+          "name": "majoor",
+          "salutation": "majoor",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-majoor.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-15",
+          "name": "luitenant-kolonel",
+          "salutation": "overste",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-luitenant_kolonel.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-16",
+          "name": "kolonel",
+          "salutation": "kolonel",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-kolonel.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-17",
+          "name": "brigadegeneraal",
+          "salutation": "generaal",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-brigade_generaal.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-18",
+          "name": "generaal-majoor",
+          "salutation": "generaal",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-generaal_majoor.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-19",
+          "name": "luitenant-generaal",
+          "salutation": "generaal",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-luitenant_generaal.svg",
+          "customSrc": ""
+        },
+        {
+          "id": "lm-20",
+          "name": "generaal",
+          "salutation": "generaal",
+          "subcat": "Officieren",
+          "image": "img/svg/Nl-landmacht-generaal.svg",
+          "customSrc": ""
+        }
+      ]
+    },
+    "landmacht-baret": {
+      "id": "landmacht-baret",
+      "name": "Baretemblemen Landmacht",
+      "subcategories": [
+        "Wapens"
+      ],
+      "items": [
+        {
+          "id": "bt-genie",
+          "name": "Genie",
+          "salutation": "",
+          "subcat": "Wapens",
+          "image": "img/jpg/Baretembleem-Genie.jpg",
+          "customSrc": ""
+        }
+      ]
+    }
+  }
+}
