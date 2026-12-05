@@ -558,6 +558,7 @@ document.getElementById("import-json-input").addEventListener("change", (e) => {
       const imported = JSON.parse(reader.result);
       if (isValidState(imported)) {
         storeState = migrateState(imported);
+        storeState.version = DATA_VERSION; // keep an imported file exactly as-is (no default decks re-added)
         uiState.selectedUnits = Object.keys(storeState.units).slice(0, 1);
         activeManageUnitId = uiState.selectedUnits[0];
         saveStore(storeState);
@@ -626,7 +627,7 @@ document.getElementById("edit-unit-name-input").addEventListener("input", (e) =>
 
 renderSetup();
 
-// Presets: files in presets/ listed in presets/index.json. Adding a preset merges its units into your data.
+// Presets: files in presets/ listed in presets/index.json. Loading a preset replaces all current units.
 async function initPresets() {
   const sel = document.getElementById("preset-select");
   const btn = document.getElementById("load-preset-btn");
@@ -649,14 +650,13 @@ async function initPresets() {
       const preset = await res.json();
       if (!isValidState(preset)) throw new Error("format");
       const incoming = migrateState(preset).units;
-      const clash = Object.keys(incoming).filter((id) => storeState.units[id]);
-      if (clash.length && !confirm(`Deze onderdelen bestaan al en worden vervangen: ${clash.map((id) => storeState.units[id].name).join(", ")}. Doorgaan?`)) return;
-      Object.assign(storeState.units, incoming);
+      if (!confirm("Alle huidige onderdelen worden vervangen door deze preset. Exporteer eerst een JSON-backup als je je eigen wijzigingen wilt bewaren. Doorgaan?")) return;
+      storeState = { version: DATA_VERSION, units: incoming };
+      uiState.selectedUnits = Object.keys(incoming).slice(0, 1);
+      activeManageUnitId = uiState.selectedUnits[0];
       saveStore(storeState);
-      activeManageUnitId = Object.keys(incoming)[0];
       renderManage();
       renderSetup();
-      alert(`${Object.keys(incoming).length} onderdeel/onderdelen toegevoegd.`);
     } catch {
       alert("Preset laden mislukt.");
     }
