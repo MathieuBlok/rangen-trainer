@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rangen Trainer - Koninklijke Landmacht</title>
+    <title>Memory Trainer</title>
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -13,14 +13,14 @@
         <div class="brand">
             <span class="brand-dot"></span>
             <div>
-                <h1>Rangen Trainer</h1>
-                <p class="subtitle">Lokaal oefenplatform - Koninklijke Landmacht</p>
+                <h1>Memory Trainer</h1>
+                <p class="subtitle">Lokaal oefenplatform</p>
             </div>
         </div>
         <nav class="nav-tabs">
             <button class="tab-btn active" data-tab="setup">Instellingen</button>
             <button class="tab-btn" data-tab="practice">Oefenen</button>
-            <button class="tab-btn" data-tab="manage">Onderdelen &amp; SVG's</button>
+            <button class="tab-btn" data-tab="manage">Beheer</button>
         </nav>
     </header>
 
@@ -29,13 +29,13 @@
         <section id="tab-setup" class="panel active">
             <div class="grid-2">
                 <div class="card">
-                    <h2>1. Onderdelen (krijgsmachtdelen / groepen)</h2>
+                    <h2>1. Onderdelen</h2>
                     <p class="muted">Selecteer een of meerdere onderdelen om te oefenen.</p>
                     <div id="units-list" class="checkbox-group"></div>
                 </div>
 
                 <div class="card">
-                    <h2>2. Sub-onderdelen (toggles)</h2>
+                    <h2>2. Sub-onderdelen</h2>
                     <p class="muted">Minstens een toggle moet aan staan om te starten.</p>
                     <div id="shared-subcats" class="toggle-list"></div>
                     <div id="extra-subcats-wrap" class="extra-wrap hidden">
@@ -53,7 +53,7 @@
                     <label class="field-label">Antwoordvorm</label>
                     <div class="segmented" id="mode-select">
                         <button type="button" class="seg-btn active" data-mode="mcq">Meerkeuze (4 opties)</button>
-                        <button type="button" class="seg-btn" data-mode="reveal">Klik om rang te tonen</button>
+                        <button type="button" class="seg-btn" data-mode="reveal">Klik om te tonen</button>
                     </div>
 
                     <label class="field-label mt-12">Oefenrichting</label>
@@ -67,14 +67,14 @@
                     <div>
                         <h2>4. Sessieregels</h2>
                         <ul class="rules-list">
-                            <li>Alle geselecteerde rangen komen in willekeurige volgorde voorbij.</li>
-                            <li>Fout beantwoorde rangen worden willekeurig opnieuw in de stapel gezet tot je ze goed
+                            <li>Alle geselecteerde onderdelen komen in willekeurige volgorde voorbij.</li>
+                            <li>Fout beantwoorde onderdelen worden willekeurig opnieuw in de stapel gezet tot je ze goed
                                 hebt.</li>
                             <li>Bij meerkeuze komen de 3 alternatieven uit actieve toggles (bij voorkeur uit hetzelfde
                                 sub-onderdeel).</li>
                         </ul>
                     </div>
-                    <button id="start-btn" class="btn-primary mt-16">Start oefening</button>
+                    <button id="start-btn" class="btn-primary mt-16">START!</button>
                 </div>
             </div>
         </section>
@@ -83,8 +83,8 @@
         <section id="tab-practice" class="panel">
             <div class="practice-header card">
                 <div>
-                    <span class="badge" id="practice-meta">Landmacht - Manschappen</span>
-                    <div class="progress-text mt-4" id="progress-text">Kaart 1 - Resterend in stapel: 0</div>
+                    <span class="badge" id="practice-meta">Nog geen onderdeel gestart!</span>
+                    <div class="progress-text mt-4" id="progress-text">Selecteer onderdelen bij de instellingen of voeg onderdelen toe</div>
                 </div>
                 <div class="stats-inline">
                     <span>Goed: <strong id="stat-correct">0</strong></span>
@@ -126,8 +126,8 @@
             <div class="card">
                 <div class="row-between">
                     <div>
-                        <h2>Onderdelen, sub-onderdelen &amp; rangen beheren</h2>
-                        <p class="muted">Pas sub-onderdelen modulair aan, wijzig rangbenamingen of koppel SVG-bestanden.
+                        <h2>Onderdelen, sub-onderdelen beheren</h2>
+                        <p class="muted">Pas sub-onderdelen modulair aan, wijzig benamingen of koppel bestanden.
                         </p>
                     </div>
                     <div class="row-gap">
