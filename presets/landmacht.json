@@ -305,7 +305,7 @@
           "name": "Fortificaties",
           "salutation": "",
           "subcat": "Genie",
-          "image": "img/jpg/Genie_Fortificaties.jpg",
+          "image": "img/jpg/Genie_Fortificatien.jpg",
           "customSrc": ""
         },
         {
@@ -430,7 +430,7 @@
         },
         {
           "id": "bt-opleidingen-kma",
-          "name": "KMA",
+          "name": "Koninklijke Militaire Academie",
           "salutation": "",
           "subcat": "Opleidingen",
           "image": "img/jpg/Opleidingen_KMA.jpg",
@@ -438,7 +438,7 @@
         },
         {
           "id": "bt-opleidingen-kms",
-          "name": "KMS",
+          "name": "Koninklijke Militaire School",
           "salutation": "",
           "subcat": "Opleidingen",
           "image": "img/jpg/Opleidingen_KMS.jpg",
