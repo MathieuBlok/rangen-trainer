@@ -176,14 +176,14 @@
       "id": "landmacht-baret",
       "name": "Baretemblemen Landmacht",
       "subcategories": [
-        "Wapens"
+        "Genie"
       ],
       "items": [
         {
           "id": "bt-genie",
           "name": "Genie",
           "salutation": "",
-          "subcat": "Wapens",
+          "subcat": "Genie",
           "image": "img/jpg/Baretembleem-Genie.jpg",
           "customSrc": ""
         }
