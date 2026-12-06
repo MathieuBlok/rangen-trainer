@@ -19,7 +19,6 @@
         </div>
         <nav class="nav-tabs">
             <button class="tab-btn active" data-tab="setup">Spel instellingen</button>
-            <button class="tab-btn" data-tab="practice">Oefenen</button>
             <button class="tab-btn" data-tab="manage">Beheer</button>
         </nav>
     </header>
@@ -27,7 +26,12 @@
     <main class="container">
         <!-- INSTELLINGEN -->
         <section id="tab-setup" class="panel active">
-            <div class="grid-2">
+            <div class="start-wrap">
+                <button id="start-btn" class="btn-primary btn-start">START!</button>
+                <p id="setup-warning" class="error-text hidden">Zet minimaal een sub-onderdeel aan om te starten.</p>
+            </div>
+
+            <div class="grid-3">
                 <div class="card">
                     <h2>1. Onderdelen</h2>
                     <p class="muted">Selecteer een of meerdere onderdelen om te oefenen.</p>
@@ -42,12 +46,8 @@
                         <h3>Afwijkende sub-onderdelen geselecteerde onderdelen</h3>
                         <div id="extra-subcats" class="toggle-list"></div>
                     </div>
-                    <p id="setup-warning" class="error-text hidden">Zet minimaal een sub-onderdeel aan om te starten.
-                    </p>
                 </div>
-            </div>
 
-            <div class="grid-2 mt-16">
                 <div class="card">
                     <h2>3. Oefenvorm &amp; richting</h2>
                     <label class="field-label">Antwoordvorm</label>
@@ -61,20 +61,6 @@
                         <button type="button" class="seg-btn active" data-dir="img-to-name">Teken -> Benaming</button>
                         <button type="button" class="seg-btn" data-dir="name-to-img">Benaming -> Teken</button>
                     </div>
-                </div>
-
-                <div class="card flex-between-col">
-                    <div>
-                        <h2>4. Sessieregels</h2>
-                        <ul class="rules-list">
-                            <li>Alle geselecteerde onderdelen komen in willekeurige volgorde voorbij.</li>
-                            <li>Fout beantwoorde onderdelen worden willekeurig opnieuw in de stapel gezet tot je ze goed
-                                hebt.</li>
-                            <li>Bij meerkeuze komen de 3 alternatieven uit actieve toggles (bij voorkeur uit hetzelfde
-                                sub-onderdeel).</li>
-                        </ul>
-                    </div>
-                    <button id="start-btn" class="btn-primary mt-16">START!</button>
                 </div>
             </div>
         </section>

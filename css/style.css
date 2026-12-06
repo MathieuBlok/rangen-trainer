@@ -548,3 +548,36 @@ button,
   .rank-edit-row { grid-template-columns: 64px 1fr; }
   .rank-edit-row > :not(.rank-thumb) { grid-column: 2; }
 }
+
+
+.start-wrap {
+  text-align: center;
+  margin: 4px 0 24px;
+}
+
+.btn-start {
+  font-size: 1.5rem;
+  padding: 16px 64px;
+  border-radius: 12px;
+}
+
+.start-wrap .error-text {
+  margin: 10px 0 0;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.grid-3 .seg-btn {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
