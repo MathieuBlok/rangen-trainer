@@ -581,3 +581,30 @@ button,
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Segmented buttons: same weight in both states so the text never changes width or wraps differently */
+.seg-btn,
+.seg-btn.active {
+  font-weight: 600;
+}
+
+.grid-3 .seg-btn {
+  padding: 10px 8px;
+  font-size: 0.88rem;
+  min-height: 48px;
+}
+
+/* Fixed width: a native select otherwise grows to its longest option. Long names are cut off with "..." */
+#manage-unit-select,
+#preset-select,
+#unit-rename-input,
+#new-unit-input {
+  width: 300px;
+  max-width: 100%;
+}
+
+#manage-unit-select,
+#preset-select {
+  text-overflow: ellipsis;
+}

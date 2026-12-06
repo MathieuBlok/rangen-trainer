@@ -52,7 +52,7 @@
                     <h2>3. Oefenvorm &amp; richting</h2>
                     <label class="field-label">Antwoordvorm</label>
                     <div class="segmented" id="mode-select">
-                        <button type="button" class="seg-btn active" data-mode="mcq">Meerkeuze (4 opties)</button>
+                        <button type="button" class="seg-btn active" data-mode="mcq">Meerkeuze<br />(4 opties)</button>
                         <button type="button" class="seg-btn" data-mode="reveal">Klik om te tonen</button>
                     </div>
 
@@ -131,17 +131,18 @@
                 <div class="grid-2 mt-16">
                     <div>
                         <label class="field-label">Kies of maak een onderdeel</label>
-                        <div class="row-gap">
+                        <div id="unit-pick-row" class="row-gap">
                             <select id="manage-unit-select" class="input"></select>
-                            <button id="delete-unit-btn" class="btn-danger btn-sm" type="button">Verwijder
-                                onderdeel</button>
+                            <button id="rename-unit-btn" class="btn-secondary btn-sm" type="button">Naam wijzigen</button>
+                            <button id="delete-unit-btn" class="btn-danger btn-sm" type="button">Verwijder onderdeel</button>
+                        </div>
+                        <div id="unit-rename-row" class="row-gap hidden">
+                            <input id="unit-rename-input" class="input" type="text" maxlength="60" placeholder="Nieuwe naam" />
+                            <button id="save-rename-btn" class="btn-primary btn-sm" type="button">Opslaan</button>
+                            <button id="cancel-rename-btn" class="btn-secondary btn-sm" type="button">Annuleer</button>
                         </div>
                         <div class="row-gap mt-8">
-                            <input id="edit-unit-name-input" class="input" type="text"
-                                placeholder="Naam van dit onderdeel" />
-                        </div>
-                        <div class="row-gap mt-8">
-                            <input id="new-unit-input" class="input" type="text"
+                            <input id="new-unit-input" class="input" type="text" maxlength="60"
                                 placeholder="Nieuw onderdeel (bijv. Luchtmacht)" />
                             <button id="add-unit-btn" class="btn-primary btn-sm" type="button">+ Onderdeel</button>
                         </div>

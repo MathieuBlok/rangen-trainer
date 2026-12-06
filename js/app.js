@@ -411,10 +411,8 @@ function renderManage() {
 
   const unit = storeState.units[activeManageUnitId];
   if (!unit) return;
-  const editNameInput = document.getElementById("edit-unit-name-input");
-  if (editNameInput) {
-    editNameInput.value = unit.name;
-  }
+  sel.title = unit.name; // full name on hover when the closed select truncates it
+  closeRename();
 
   const chips = document.getElementById("manage-subcats-chips");
   chips.innerHTML = "";
@@ -611,18 +609,40 @@ document.getElementById("reset-default-btn").addEventListener("click", () => {
   renderSetup();
 });
 
-document.getElementById("edit-unit-name-input").addEventListener("input", (e) => {
-  const newName = e.target.value.trim();
+// Inline rename: the select row is swapped for an input + Opslaan/Annuleer in the same spot.
+function openRename() {
   const unit = storeState.units[activeManageUnitId];
-  if (!unit || !newName) return;
-
-  unit.name = newName;
-  saveStore(storeState);
-
-  const selectedOption = document.querySelector(`#manage-unit-select option[value="${activeManageUnitId}"]`);
-  if (selectedOption) {
-    selectedOption.textContent = newName;
+  if (!unit) return;
+  const input = document.getElementById("unit-rename-input");
+  input.value = unit.name;
+  document.getElementById("unit-pick-row").classList.add("hidden");
+  document.getElementById("unit-rename-row").classList.remove("hidden");
+  input.focus();
+  input.select();
+}
+function closeRename() {
+  document.getElementById("unit-rename-row").classList.add("hidden");
+  document.getElementById("unit-pick-row").classList.remove("hidden");
+}
+function saveRename() {
+  const unit = storeState.units[activeManageUnitId];
+  const input = document.getElementById("unit-rename-input");
+  const name = input.value.trim();
+  if (!unit || !name) {
+    input.focus();
+    return;
   }
+  unit.name = name;
+  saveStore(storeState);
+  renderManage();
+  renderSetup();
+}
+document.getElementById("rename-unit-btn").addEventListener("click", openRename);
+document.getElementById("save-rename-btn").addEventListener("click", saveRename);
+document.getElementById("cancel-rename-btn").addEventListener("click", closeRename);
+document.getElementById("unit-rename-input").addEventListener("keydown", (e) => {
+  if (e.key === "Enter") saveRename();
+  if (e.key === "Escape") closeRename();
 });
 
 renderSetup();
