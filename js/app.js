@@ -395,7 +395,7 @@ document.getElementById("grade-wrong-btn").addEventListener("click", () => {
 
 document.getElementById("next-card-btn").addEventListener("click", nextCard);
 
-// Beheer & SVG's
+// Beheer
 let activeManageUnitId = Object.keys(storeState.units)[0] || "landmacht";
 
 function renderManage() {
